@@ -29,6 +29,6 @@ if [ ! -f "$keystore" ]; then
         -dname "CN=Android Debug,O=Android,C=US"
 fi
 "$tools/apksigner" sign --ks "$keystore" --ks-key-alias androiddebugkey \
-    --ks-pass pass:android --key-pass pass:android --out "$work/My-Index.apk" "$work/aligned.apk"
-"$tools/apksigner" verify --verbose "$work/My-Index.apk"
-mv "$work/My-Index.apk" My-Index.apk
+    --ks-pass pass:android --key-pass pass:android --out "$work/myPWA.apk" "$work/aligned.apk"
+"$tools/apksigner" verify --verbose "$work/myPWA.apk"
+mv "$work/myPWA.apk" myPWA.apk

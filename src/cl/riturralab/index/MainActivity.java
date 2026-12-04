@@ -40,7 +40,7 @@ public final class MainActivity extends Activity {
         LinearLayout header = column();
         header.setPadding(dp(20), dp(20), dp(20), dp(16));
         header.setBackgroundColor(INK);
-        header.addView(label("My Index", 28, Color.WHITE, true));
+        header.addView(label("myPWA", 28, Color.WHITE, true));
         header.addView(label("Tus sitios favoritos", 15, 0xffbceadf, false));
         surface.addView(header);
 
